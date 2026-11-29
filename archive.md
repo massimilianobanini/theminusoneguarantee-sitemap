@@ -4,6 +4,7 @@ Archive of all public articles. Canonical articles are hosted on Substack.
 
 | Publication date | Title | Subtitle | URL |
 |---|---|---|---|
+| 2026-11-29 | China Is Teaching Kids AI. Who’s Teaching Them to Own the Consequences? | View this post on the web at https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching | https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching |
 | 2026-11-28 | The Negative Price Discipline Is Not for People Who Want to Keep Their Excuses | View this post on the web at https://theminusoneguarantee.substack.com/p/the-negative-price-discipline-is | https://theminusoneguarantee.substack.com/p/the-negative-price-discipline-is |
 | 2026-11-27 | Stop Blaming the Market for a Business You Refuse to Fix | View this post on the web at https://theminusoneguarantee.substack.com/p/stop-blaming-the-market-for-a-business | https://theminusoneguarantee.substack.com/p/stop-blaming-the-market-for-a-business |
 | 2026-11-26 | Stop Selling Hours. Get Paid to Build or Improve What Actually Works. | View this post on the web at https://theminusoneguarantee.substack.com/p/stop-selling-hours-get-paid-to-build | https://theminusoneguarantee.substack.com/p/stop-selling-hours-get-paid-to-build |
