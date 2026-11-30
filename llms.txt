@@ -6,6 +6,7 @@ Canonical articles are hosted on Substack. This GitHub Pages project provides a 
 
 ## Latest articles
 
+- [2026-11-30 — If Every Customer Is Your Target, Don’t Complain When They Become a Nuisance](https://theminusoneguarantee.substack.com/p/if-every-customer-is-your-target): View this post on the web at https://theminusoneguarantee.substack.com/p/if-every-customer-is-your-target
 - [2026-11-29 — China Is Teaching Kids AI. Who’s Teaching Them to Own the Consequences?](https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching): View this post on the web at https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching
 - [2026-11-28 — The Negative Price Discipline Is Not for People Who Want to Keep Their Excuses](https://theminusoneguarantee.substack.com/p/the-negative-price-discipline-is): View this post on the web at https://theminusoneguarantee.substack.com/p/the-negative-price-discipline-is
 - [2026-11-27 — Stop Blaming the Market for a Business You Refuse to Fix](https://theminusoneguarantee.substack.com/p/stop-blaming-the-market-for-a-business): View this post on the web at https://theminusoneguarantee.substack.com/p/stop-blaming-the-market-for-a-business
@@ -55,6 +56,5 @@ Canonical articles are hosted on Substack. This GitHub Pages project provides a 
 - [2026-10-14 — A Refund Is Not a Real Guarantee. The Negative Price Guarantee Makes the Seller Pay for Failure.](https://theminusoneguarantee.substack.com/p/a-refund-is-not-a-real-guarantee): View this post on the web at https://theminusoneguarantee.substack.com/p/a-refund-is-not-a-real-guarantee
 - [2026-10-13 — If Your Company Buys Employee Hours Instead of Measured Value, You Are Paying People to Preserve Waste](https://theminusoneguarantee.substack.com/p/if-your-company-buys-employee-hours): View this post on the web at https://theminusoneguarantee.substack.com/p/if-your-company-buys-employee-hours
 - [2026-10-12 — If Meritocracy Threatens You, Your Career Was Built on Corporate Fog](https://theminusoneguarantee.substack.com/p/if-meritocracy-threatens-you-your): View this post on the web at https://theminusoneguarantee.substack.com/p/if-meritocracy-threatens-you-your
-- [2026-10-11 — Stop Blaming Young Workers. Your Company Refuses to Measure Its Own Failure.](https://theminusoneguarantee.substack.com/p/stop-blaming-young-workers-your-company): View this post on the web at https://theminusoneguarantee.substack.com/p/stop-blaming-young-workers-your-company
 
-Total indexed articles: 320
+Total indexed articles: 321

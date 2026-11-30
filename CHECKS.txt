@@ -1,18 +1,18 @@
 The -1 Guarantee — GitHub files verification report
-Generated: 2026-11-29
+Generated: 2026-11-30
 
 SOURCE
 - Primary discovery: Gmail newsletter delivery from The -1 Guarantee / Substack
 - New canonical URLs in this sync: 1
 
 STRUCTURAL CHECKS
-- Articles: 320
-- Unique URLs: 320/320
+- Articles: 321
+- Unique URLs: 321/321
 - Duplicate URLs: 0
-- URLs with expected Substack /p/ prefix: 320/320
-- Titles present: 320/320
-- Subtitles present: 320/320
-- Date range: 2026-01-14 to 2026-11-29
+- URLs with expected Substack /p/ prefix: 321/321
+- Titles present: 321/321
+- Subtitles present: 321/321
+- Date range: 2026-01-14 to 2026-11-30
 
 SAFETY
 - Existing historical URLs are preserved automatically.
