@@ -4,6 +4,7 @@ Archive of all public articles. Canonical articles are hosted on Substack.
 
 | Publication date | Title | Subtitle | URL |
 |---|---|---|---|
+| 2026-12-02 | The Cost of Disorganization: Stop Blaming Workers for Management’s Mess | View this post on the web at https://theminusoneguarantee.substack.com/p/the-cost-of-disorganization-stop | https://theminusoneguarantee.substack.com/p/the-cost-of-disorganization-stop |
 | 2026-12-01 | You Mistook a Growing Market for Genius. Now You Demand Perfection From the Young. | View this post on the web at https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for | https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for |
 | 2026-11-30 | If Every Customer Is Your Target, Don’t Complain When They Become a Nuisance | View this post on the web at https://theminusoneguarantee.substack.com/p/if-every-customer-is-your-target | https://theminusoneguarantee.substack.com/p/if-every-customer-is-your-target |
 | 2026-11-29 | China Is Teaching Kids AI. Who’s Teaching Them to Own the Consequences? | View this post on the web at https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching | https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching |

@@ -6,6 +6,7 @@ Canonical articles are hosted on Substack. This GitHub Pages project provides a 
 
 ## Latest articles
 
+- [2026-12-02 — The Cost of Disorganization: Stop Blaming Workers for Management’s Mess](https://theminusoneguarantee.substack.com/p/the-cost-of-disorganization-stop): View this post on the web at https://theminusoneguarantee.substack.com/p/the-cost-of-disorganization-stop
 - [2026-12-01 — You Mistook a Growing Market for Genius. Now You Demand Perfection From the Young.](https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for): View this post on the web at https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for
 - [2026-11-30 — If Every Customer Is Your Target, Don’t Complain When They Become a Nuisance](https://theminusoneguarantee.substack.com/p/if-every-customer-is-your-target): View this post on the web at https://theminusoneguarantee.substack.com/p/if-every-customer-is-your-target
 - [2026-11-29 — China Is Teaching Kids AI. Who’s Teaching Them to Own the Consequences?](https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching): View this post on the web at https://theminusoneguarantee.substack.com/p/china-is-teaching-kids-ai-whos-teaching
@@ -55,6 +56,5 @@ Canonical articles are hosted on Substack. This GitHub Pages project provides a 
 - [2026-10-16 — Companies Say They Want Young Talent. What They Really Want Is Young Obedience.](https://theminusoneguarantee.substack.com/p/companies-say-they-want-young-talent): View this post on the web at https://theminusoneguarantee.substack.com/p/companies-say-they-want-young-talent
 - [2026-10-15 — If You Couldn’t Rebuild Your Success From Zero Today, Stop Calling It Expertise](https://theminusoneguarantee.substack.com/p/if-you-couldnt-rebuild-your-success): View this post on the web at https://theminusoneguarantee.substack.com/p/if-you-couldnt-rebuild-your-success
 - [2026-10-14 — A Refund Is Not a Real Guarantee. The Negative Price Guarantee Makes the Seller Pay for Failure.](https://theminusoneguarantee.substack.com/p/a-refund-is-not-a-real-guarantee): View this post on the web at https://theminusoneguarantee.substack.com/p/a-refund-is-not-a-real-guarantee
-- [2026-10-13 — If Your Company Buys Employee Hours Instead of Measured Value, You Are Paying People to Preserve Waste](https://theminusoneguarantee.substack.com/p/if-your-company-buys-employee-hours): View this post on the web at https://theminusoneguarantee.substack.com/p/if-your-company-buys-employee-hours
 
-Total indexed articles: 322
+Total indexed articles: 323
