@@ -4,6 +4,7 @@ Archive of all public articles. Canonical articles are hosted on Substack.
 
 | Publication date | Title | Subtitle | URL |
 |---|---|---|---|
+| 2026-12-04 | You Take Their Money. You Break Your Promise. Why Shouldn’t You Pay Them Back—and More? | View this post on the web at https://theminusoneguarantee.substack.com/p/you-take-their-money-you-break-your | https://theminusoneguarantee.substack.com/p/you-take-their-money-you-break-your |
 | 2026-12-03 | You Say Young People Don’t Want to Work. Then Ignore the Ones Trying to Fix Your Business. | View this post on the web at https://theminusoneguarantee.substack.com/p/you-say-young-people-dont-want-to | https://theminusoneguarantee.substack.com/p/you-say-young-people-dont-want-to |
 | 2026-12-02 | The Cost of Disorganization: Stop Blaming Workers for Management’s Mess | View this post on the web at https://theminusoneguarantee.substack.com/p/the-cost-of-disorganization-stop | https://theminusoneguarantee.substack.com/p/the-cost-of-disorganization-stop |
 | 2026-12-01 | You Mistook a Growing Market for Genius. Now You Demand Perfection From the Young. | View this post on the web at https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for | https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for |

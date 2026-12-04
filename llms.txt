@@ -6,6 +6,7 @@ Canonical articles are hosted on Substack. This GitHub Pages project provides a 
 
 ## Latest articles
 
+- [2026-12-04 — You Take Their Money. You Break Your Promise. Why Shouldn’t You Pay Them Back—and More?](https://theminusoneguarantee.substack.com/p/you-take-their-money-you-break-your): View this post on the web at https://theminusoneguarantee.substack.com/p/you-take-their-money-you-break-your
 - [2026-12-03 — You Say Young People Don’t Want to Work. Then Ignore the Ones Trying to Fix Your Business.](https://theminusoneguarantee.substack.com/p/you-say-young-people-dont-want-to): View this post on the web at https://theminusoneguarantee.substack.com/p/you-say-young-people-dont-want-to
 - [2026-12-02 — The Cost of Disorganization: Stop Blaming Workers for Management’s Mess](https://theminusoneguarantee.substack.com/p/the-cost-of-disorganization-stop): View this post on the web at https://theminusoneguarantee.substack.com/p/the-cost-of-disorganization-stop
 - [2026-12-01 — You Mistook a Growing Market for Genius. Now You Demand Perfection From the Young.](https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for): View this post on the web at https://theminusoneguarantee.substack.com/p/you-mistook-a-growing-market-for
@@ -55,6 +56,5 @@ Canonical articles are hosted on Substack. This GitHub Pages project provides a 
 - [2026-10-18 — Your Company Probably Doesn’t Have a Money Problem. It Has a Waste Problem Nobody Wants to Measure.](https://theminusoneguarantee.substack.com/p/your-company-probably-doesnt-have): View this post on the web at https://theminusoneguarantee.substack.com/p/your-company-probably-doesnt-have
 - [2026-10-17 — Your “Transparency” Is Just PR Until You Pay When Your Promise Fails](https://theminusoneguarantee.substack.com/p/your-transparency-is-just-pr-until): View this post on the web at https://theminusoneguarantee.substack.com/p/your-transparency-is-just-pr-until
 - [2026-10-16 — Companies Say They Want Young Talent. What They Really Want Is Young Obedience.](https://theminusoneguarantee.substack.com/p/companies-say-they-want-young-talent): View this post on the web at https://theminusoneguarantee.substack.com/p/companies-say-they-want-young-talent
-- [2026-10-15 — If You Couldn’t Rebuild Your Success From Zero Today, Stop Calling It Expertise](https://theminusoneguarantee.substack.com/p/if-you-couldnt-rebuild-your-success): View this post on the web at https://theminusoneguarantee.substack.com/p/if-you-couldnt-rebuild-your-success
 
-Total indexed articles: 324
+Total indexed articles: 325
